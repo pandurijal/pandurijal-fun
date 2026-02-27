@@ -23,9 +23,17 @@ export default function Layout({ children }: LayoutProps) {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay: 0.2 }}
       >
-        <p>Built by Pandu</p>
-        <p>Senior Software Engineer</p>
-        <p className="italic mt-1">Occasionally unserious</p>
+        <p>
+          Built by{' '}
+          <a
+            href="https://pandurijal.com"
+            target="_blank"
+            rel="noreferrer"
+            className="text-black/60 hover:text-black transition-colors duration-200 hover-underline"
+          >
+            Pandu Rijal Pasa
+          </a>
+        </p>
       </motion.footer>
     </div>
   );
